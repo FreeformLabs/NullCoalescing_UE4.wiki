@@ -4,11 +4,11 @@ Null Coalescing for UE4 is a plugin that adds the Null Coalescing and Null Coale
 
 **The Null Coalescing Operator returns the first of its given inputs that is not null.**
 
-![](https://raw.githubusercontent.com/FreeformLabs/NullCoalescing_UE4/main/Null%20Coalescing%20Operator.png)
+![](https://raw.githubusercontent.com/FreeformLabs/NullCoalescing_UE4/main/null%20coalescing%20in%20event%20graph.webp)
 
 **The Null Assignment Operator performs lazy initialization.**
 
-![](https://raw.githubusercontent.com/FreeformLabs/NullCoalescing_UE4/main/Null%20Coalescing%20Assignment%20Operator.png)
+![](https://raw.githubusercontent.com/FreeformLabs/NullCoalescing_UE4/main/Example%20lazy%20init.webp)
 
 This plugin introduces the Null Coalescing and Null Coalescing Assignment operators as native language features to Blueprints.  The nodes included in the plugin are not simply `UFUNCTION(BlueprintCallable)`-decorated functions, but rather implementations of `UK2Node` that generate optimized bytecode, and support other bespoke interactions within the graph editor.
 
